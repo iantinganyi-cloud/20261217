@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>3D 小鎮冒險 - 電玩店與書店</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- 3D 小鎮渲染畫布 -->
+  <canvas id="game-canvas"></canvas>
+
+  <!-- 靠近門口時的提示文字 -->
+  <div id="prompt-text">按 E 開門</div>
+
+  <!-- 畫面最上方中央的闖關完成橫幅 -->
+  <div id="clear-banner">闖關完成！</div>
+
+  <!-- 進出店鋪時的黑幕轉場遮罩 -->
+  <div id="fade-overlay"></div>
+
+  <!-- 全螢幕載入 game/index.html 的 p5.js 電動玩具遊戲 -->
+  <iframe id="game-iframe" title="電玩店 p5.js 遊戲"></iframe>
+
+  <!-- 書店加減乘除測驗視窗 -->
+  <div id="bookstore-overlay">
+    <div id="bookstore-card">
+      <h2>📚 小鎮書店・加減乘除測驗</h2>
+      <div id="math-progress">第 1 / 3 題</div>
+      <div id="math-question">3 + 5 = ?</div>
+      <input id="math-input" type="number" placeholder="輸入答案" />
+      <div id="math-feedback"></div>
+      <div class="book-btn-row">
+        <button id="math-submit-btn" class="book-btn">送出答案</button>
+        <button id="math-exit-btn" class="book-btn">離開書店</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 手機版左下角方向鍵與右下角圓形 E 按鈕 -->
+  <div id="mobile-controls">
+    <div id="dpad">
+      <div></div>
+      <button class="dpad-btn" id="btn-up">↑</button>
+      <div></div>
+      <button class="dpad-btn" id="btn-left">←</button>
+      <div></div>
+      <button class="dpad-btn" id="btn-right">→</button>
+      <div></div>
+      <button class="dpad-btn" id="btn-down">↓</button>
+      <div></div>
+    </div>
+    <button id="btn-action">E</button>
+  </div>
+
+  <!-- 以 ES Module 載入主程式 -->
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
